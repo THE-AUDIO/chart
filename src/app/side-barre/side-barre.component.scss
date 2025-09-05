@@ -1,0 +1,14 @@
+.option {
+    div{
+        cursor: pointer;
+        transition: 300ms ease all;
+    }
+}
+.active{
+    background-color: #195ff2 !important;
+    color: white !important;
+}
+
+.transition_autre_option{
+        transition: 300ms ease all;
+}

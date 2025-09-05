@@ -1,0 +1,14 @@
+.container-graph{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 25%;
+    gap: 1rem;
+    padding: 1rem;
+    .grap-item{
+        grid-column: 6 span;
+        grid-row: 2 span;
+        width: 100%;
+        height: 100%;
+        align-content: center;
+    }
+}
